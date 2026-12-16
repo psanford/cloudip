@@ -3,10 +3,10 @@ module github.com/psanford/cloudip
 go 1.26.0
 
 require (
-	github.com/psanford/awsip v0.0.0-20261213225429-842c71e8138f
+	github.com/psanford/awsip v0.0.0-20261215034250-4dcfd649fd8b
 	github.com/psanford/cloudflareip v0.0.0-20240811072658-acd6b0d934b9
 	github.com/psanford/gcpip v0.0.0-20261208193325-f99dc185d913
-	github.com/psanford/githubip v0.0.0-20261212002558-dca193e45d71
+	github.com/psanford/githubip v0.0.0-20261216025527-43fe8aa4a82e
 )
 
 require (
