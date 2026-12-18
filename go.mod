@@ -3,15 +3,15 @@ module github.com/psanford/cloudip
 go 1.26.0
 
 require (
-	github.com/psanford/awsip v0.0.0-20261216180028-764822a38408
+	github.com/psanford/awsip v0.0.0-20261217142540-fb0f67caed65
 	github.com/psanford/cloudflareip v0.0.0-20240811072658-acd6b0d934b9
 	github.com/psanford/gcpip v0.0.0-20261216025804-610fa2af0c68
-	github.com/psanford/githubip v0.0.0-20261217141733-874d8744a7b9
+	github.com/psanford/githubip v0.0.0-20261218134802-2fb515780a47
 )
 
 require (
 	github.com/gaissmai/cidrtree v0.5.0 // indirect
-	github.com/gaissmai/extnetip v1.4.1 // indirect
+	github.com/gaissmai/extnetip v1.4.2 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
